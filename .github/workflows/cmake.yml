@@ -26,7 +26,8 @@ jobs:
       run: |
            echo "CFLAGS=-m32" >> $GITHUB_ENV
            echo "CXXFLAGS=-m32" >> $GITHUB_ENV
-           sudo apt install gcc-multilib g++-multilib
+           sudo apt-get update
+           sudo apt-get install gcc-multilib g++-multilib
       if: matrix.platform == 'x86' && matrix.os == 'ubuntu-latest'
 
     - name: Setup python
