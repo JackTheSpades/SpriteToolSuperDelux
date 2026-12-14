@@ -9,6 +9,7 @@
 - (Atari2.0) Add a --measure cli switch that measures the time taken by each call to asar_patch. This is useful for debugging and optimization purposes, especially to find out which routines are taking the most time to insert.
 - (Atari2.0) Add minimal support for translucent tiles in the JSON sprite displays. To make a tile translucent, you must add 0x8000 to it. Keep in mind that doing so makes the JSON incompatible with the CFG Editor.
 - (Atari2.0) Make the C# CFG Editor load sprites with translucent tiles in the JSON without crashing, but not support them. It prints a warning saying that they are explicitely unsupported.
+- (DonutSMWC) Fix a bug where tiles past 0x3FF would get offset and break pages past 104 for External Graphics used for custom sprite displays.
 
 ## Version 1.43 (December 12, 2025)
 - (Atari2.0) Link statically to Asar instead of dynamically so Pixi doesn't need asar.dll to run anymore, if an external tool prefers dynamic linking, they can still build from source and link dynamically by setting the CMake variable ASAR_USE_DLL to ON.
