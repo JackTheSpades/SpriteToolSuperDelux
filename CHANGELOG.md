@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 1.44 (TBD)
+## Version 1.44 (December 16, 2026)
 - (Atari2.0) Added a -wnodep command line option to disable exclusively asar deprecation warnings while keeping other warnings enabled, this is not recommended and should only be used if you know what you're doing.
 - (Atari2.0) Fix a bug where warnings would be printed more than once because they weren't cleared.
 - (Atari2.0) Fix a bug where by having -pl on the command line but then having no per-level sprites in the list would cause the tool to insert the 0xFF "dummy" byte which caused the cleanup code to report "block size not multiple of 16" error, thanks to imamelia for giving me a repro case.
