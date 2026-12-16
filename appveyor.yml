@@ -4,7 +4,7 @@ image:
     - macos-sonoma
 environment:
   ATARISMWC_AUTH_KEY:
-    secure: vlzlBrls8WMRZ/TcnsuPMRp18dmhpznf+hZVaXEf9HE=
+    secure: SQGxEqSK7lecetG79StDq6qEdnRRIgr+9kcOvTMqyq3cwv8SCAzVWZLB6d/PQ5Cx
 
 for:
   -
