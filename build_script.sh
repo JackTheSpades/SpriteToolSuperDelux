@@ -23,7 +23,7 @@ fi
 OS_NAME=$(uname -s)
 COMPILER_FLAGS=""
 ZIP_SUFFIX=""
-CPU_CORES=1
+CPU_CORES=$(getconf _NPROCESSORS_ONLN)
 
 if [[ "$OS_NAME" == "Linux" ]]; then
     ZIP_SUFFIX="linux-x64"
@@ -45,7 +45,7 @@ cmake -DASAR_USE_DLL=$CMAKE_ASAR_USE_DLL \
       -DCMAKE_BUILD_TYPE=Release \
       -S ..
 
-cmake --build . --target pixi --config MinSizeRel --parallel
+cmake --build . --target pixi --config MinSizeRel --parallel "$CPU_CORES"
 
 cd ..
 
